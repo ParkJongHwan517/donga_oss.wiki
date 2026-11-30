@@ -18,9 +18,6 @@ git push --force-with-lease origin <브랜치>
 ```
 `main`에는 쓰지 마세요.
 
-### 기여자(contributors)가 2명으로 뜬다
-커밋 메시지 끝의 `Co-Authored-By:` 줄 때문입니다. 그 줄을 지우고 `git commit --amend`한 뒤 `--force-with-lease`로 push합니다.
-
 ### 내 PR을 Approve할 수 없다
 GitHub는 PR 작성자가 자기 PR을 승인하지 못하게 합니다.
 - 개인 레포라면 브랜치 보호의 **Require approvals**를 끕니다. (PR 필수만 유지)
